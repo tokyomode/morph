@@ -1,0 +1,31 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141414"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>MORPH</title><meta name="apple-mobile-web-app-title" content="MORPH"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png">
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{background:#141414;color:#f2f2f2;font:16px/1.4 -apple-system,Inter,sans-serif;overflow-x:hidden;color-scheme:dark}
+main{max-width:480px;margin:auto;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 90px)}
+h1{font-size:28px;letter-spacing:-.02em}h2{font-size:17px;margin-bottom:6px}small,.m{color:#929292;font-size:13px}
+.card{background:#1e1e1e;border:1px solid #333;border-radius:12px;padding:14px;margin-top:12px}
+.row{display:flex;align-items:center;gap:10px;justify-content:space-between}.grow{flex:1;min-width:0}
+.step{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid #333;background:none;padding:12px 0;border-radius:0}
+.ck{width:26px;height:26px;flex:none;border:1.5px solid #666;border-radius:50%;display:grid;place-items:center;color:transparent;transition:.2s}
+.on .ck{background:#b8b8b8;border-color:#b8b8b8;color:#141414;transform:scale(1.05)}.on b{color:#929292;text-decoration:line-through}
+button,input,select,textarea,.btn{font:inherit;color:inherit;background:#292929;border:1px solid #333;border-radius:8px;padding:9px 12px;max-width:100%}
+textarea,.full{width:100%}button:active{opacity:.6}label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.bar{height:4px;background:#292929;border-radius:2px;margin-top:10px}.bar i{display:block;height:100%;background:#b8b8b8;transition:width .35s}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;margin-top:10px}
+.cal button{padding:0;height:52px;position:relative;background:#232323;border-color:transparent}
+.cal .az{background:#363636}.cal .full{background:#4a4a4a}.cal .part{border:1px dashed #929292}.cal .miss{color:#666;background:none;border-color:#333}
+.cal .now{border:2px solid #f2f2f2}.cal button span{display:block;font-size:11px;height:14px;color:#b8b8b8}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#1a1a1a;border-top:1px solid #333;padding:6px 0 env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;border:0;color:#666;font-size:11px}nav .sel{color:#f2f2f2}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ck svg{width:16px;height:16px;stroke-width:3}
+dialog{margin:auto auto 0;width:100%;max-width:480px;max-height:85dvh;background:#1e1e1e;color:inherit;border:1px solid #333;border-radius:16px 16px 0 0;padding:16px 16px calc(env(safe-area-inset-bottom) + 16px)}
+dialog[open]{animation:up .25s ease-out}dialog::backdrop{background:#000a}@keyframes up{from{transform:translateY(40px);opacity:0}}
+img{max-width:100%;border-radius:8px;display:block}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.two>*{min-width:0;width:100%}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main id="app"></main><nav id="nav"></nav><dialog id="dlg"></dialog><script src="app.js"></script></body></html>
